@@ -620,7 +620,8 @@
     "remote.SSH.remotePlatform": {
         "g33": "linux",
         "g46": "linux",
-        "g32": "linux"
+        "g32": "linux",
+        "g48": "linux"
     },
 
 }
